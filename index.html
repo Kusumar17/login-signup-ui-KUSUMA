@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Login</h2>
+
+    <form id="loginForm">
+        <input type="email" id="loginEmail" placeholder="Email">
+        <small class="error" id="loginEmailError"></small>
+
+        <input type="password" id="loginPassword" placeholder="Password">
+        <small class="error" id="loginPasswordError"></small>
+
+    
+        <div class="show-password">
+        <input type="checkbox" id="showPwd" onclick="togglePassword()">
+        <label for="showPwd">Show Password</label>
+</div>
+
+        <button type="submit">Login</button>
+        <p>Don't have an account? <a href="signup.html">Sign up</a></p>
+    </form>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
